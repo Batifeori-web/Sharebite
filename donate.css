@@ -1,4 +1,4 @@
-*{
+ *{
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -39,12 +39,12 @@ color: lavenderblush;
   margin: 0 auto;
   padding: 0 0.2rem;
 }
-/* .h2 {
+.h2 {
   font-family:  'Poppins'  'Arial Narrow Bold', sans-serif;
   color: var(--bg-dark);
   margin-bottom: 0.4rem;
   line-height: 1.1;
-  } */
+  } 
  .p {
   margin-bottom: 1rem;
 }
@@ -121,8 +121,8 @@ background:   #4C194E
   margin-top: 1.25rem;
   background: var(--card-bg);
   padding: 1rem;
-  /* border-radius: 10px; */
-  width: 100%;
+  border-radius: 10px; 
+   width: 100%;
   box-shadow: 0 8px 18px var(--shadow);
 }
 .contact-form {
@@ -209,4 +209,4 @@ footer {
   display: flex;
   justify-content: center;
   align-items: center;
-}
+} 

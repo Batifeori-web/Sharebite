@@ -3,19 +3,7 @@
   margin: 0;
   padding: 0;
 }
-/* .root{
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  :root {
-  --primary-color: #f6f7de;
-  --primary-dark: #ffe;
-  --text-light: #ffffff;
-  --bg-dark: #fff;
-  --card-bg:#fff;
-  --shadow:rgba(0,0,0,0.1);
-  --brand-blue:#007bff;
-  --muted:#555; */
+
 body{
   font-family: 'Poppins', sans-serif;
   font-weight: 400;
@@ -199,14 +187,10 @@ background:   #4C194E
     flex-direction: flex;
   }
 footer {
-  margin-top: 300px;
-  padding: 1rem;
-  font-size: 0.9rem;
+  padding: 30px 0 20px;
+  font-size: 1.2rem;
   color: black;
-  margin: bottom 100px;
-  margin-right: 250px;
-  margin-left: 80px;
   display: flex;
   justify-content: center;
   align-items: center;
-} 
+}
